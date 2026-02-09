@@ -245,7 +245,7 @@ export default function App() {
     const body = `I said YES!\n\nHere are the details:\nDate: ${formData.date}\nTime: ${formData.time}\nDress Code: ${formData.dressCode}\nDress Color: ${formData.dressColor}\n\nSee you there!`;
     
     // Opens user's default mail client
-    window.location.href = `mailto:your-shyamyobel"gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:shyamyobel@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   };
 
   const handleHeartPop = useCallback((msg, x, y) => {
